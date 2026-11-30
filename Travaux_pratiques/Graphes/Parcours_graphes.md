@@ -88,16 +88,13 @@ def BFS(g, depart):
     et renvoie la liste des sommets visités dans l'ordre du parcours.
     '''
     traites = []
-    decouverts = [depart]
-    en_attente = [depart]
-    while en_attente != [] :
-        sommet = en_attente.pop(0)
-        voisins = g.voisins(sommet)
-        for voisin in voisins:
-            if voisin not in decouverts:
-                decouverts.append(voisin)
-                en_attente.append(voisin)
-        traites.append(sommet)
+    decouverts = 
+    en_attente = 
+    while  :
+        sommet = 
+        voisins = 
+        for  in voisins:
+
     return traites
 ```
 
@@ -183,20 +180,15 @@ def recherche_chemin(g, depart, arrivee):
     Renvoie alors le chemin du depart vers arrivee.
     '''
     traites = []
-    decouverts = [depart]
-    en_attente = [depart]
-    parent = {}
-    while en_attente != [] :
-        sommet = en_attente.pop(0)
-        voisins = g.voisins(sommet)
-        for voisin in voisins:
-            if voisin not in decouverts:
-                decouverts.append(voisin)
-                en_attente.append(voisin)
-                parent[voisin] = sommet
-                if voisin == arrivee:
-                    return remonte_chemin(depart, arrivee, parent)
-        traites.append(sommet)
+    decouverts = 
+    en_attente = 
+    parent = 
+    while  :
+        sommet = 
+        voisins = 
+        for 
+
+
     return "non trouvé"  
 
 def remonte_chemin(depart, arrivee, parent):
@@ -233,10 +225,10 @@ C'est un parcours qui s'écrit naturellement de manière **récursive** :
 
 ```python
 def DFSrec(g, traites, actuel):
-    traites.append(actuel)
-    for voisin in g.voisins(actuel):
-        if voisin not in traites:
+
+    for 
             DFSrec(g, traites, voisin)
+
     return traites
 ```
 
@@ -273,16 +265,11 @@ Il «suffit» de remplacer la file du parcours BFS par une **pile**. Ainsi, on 
 
 ```python
 def DFS_iteratif(graphe, start):
-    traites = []
-    en_attente = [start]
-    while en_attente != []:
-        actuel = en_attente.pop()
-        if actuel not in traites:
-            voisins = g.voisins(actuel)[::-1]
-            for voisin in voisins:
-                if voisin not in traites:
-                    en_attente.append(voisin)
-            traites.append(actuel)
+    traites = 
+    en_attente = 
+    while 
+        actuel = 
+
     return traites
 ```
 
