@@ -1,3 +1,7 @@
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<link rel="stylesheet" href="../../../css/bordure.css">
+
 # la Py rinthe
 
 # Génération d'un labyrinthe
@@ -56,7 +60,8 @@ class Labyrinthe:
 
 Pour contrôler notre travail, il faut un outil graphique pour dessiner les labyrinthes. On utilisera naturellement le module `pygame`.
 
-<aside>
+
+<div class="methode" markdown="1">
 💡
 
 Modèle à utiliser et à compléter au fur et à mesure
@@ -97,7 +102,7 @@ while continuer:
 pygame.quit()
 ```
 
-</aside>
+</div>
 
 ---
 
