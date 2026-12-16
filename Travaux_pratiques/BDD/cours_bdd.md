@@ -358,7 +358,6 @@ On peut également représenter ce schéma sous la forme d'un diagramme relation
 
 
 <pre class="mermaid">
-```mermaid
 erDiagram
     LIVRES ||--o{ EMPRUNTS : concerne
     USAGERS ||--o{ EMPRUNTS : effectue
@@ -385,7 +384,6 @@ erDiagram
         int id_livre FK
         date date_emprunt
     }
-```
 </pre>
 
 Dans cette représentation :
@@ -670,7 +668,6 @@ Après ces modifications, nous obtenons le schéma relationnel suivant :
 **Auteur_de** (<u>#id_auteur</u> Int, <u>#id_livre</u> Int)
 
 <pre class="mermaid">
-```mermaid
 erDiagram
     USAGERS ||--o{ EMPRUNTS : effectue
     LIVRES ||--o{ EMPRUNTS : concerne
@@ -709,7 +706,6 @@ erDiagram
         int id_auteur PK, FK
         int id_livre PK, FK
     }
-```
 </pre>
 ---
 
