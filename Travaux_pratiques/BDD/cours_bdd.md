@@ -356,6 +356,8 @@ Nous pouvons désormais représenter le schéma relationnel complet de notre bib
 
 On peut également représenter ce schéma sous la forme d'un diagramme relationnel.
 
+
+<pre class="mermaid">
 ```mermaid
 erDiagram
     LIVRES ||--o{ EMPRUNTS : concerne
@@ -384,6 +386,7 @@ erDiagram
         date date_emprunt
     }
 ```
+</pre>
 
 Dans cette représentation :
 
@@ -666,6 +669,7 @@ Après ces modifications, nous obtenons le schéma relationnel suivant :
 
 **Auteur_de** (<u>#id_auteur</u> Int, <u>#id_livre</u> Int)
 
+<pre class="mermaid">
 ```mermaid
 erDiagram
     USAGERS ||--o{ EMPRUNTS : effectue
@@ -706,7 +710,7 @@ erDiagram
         int id_livre PK, FK
     }
 ```
-
+</pre>
 ---
 
 ## 6. Concevoir une base de données relationnelle
