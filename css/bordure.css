@@ -22,3 +22,26 @@ CSS
     margin: 20px 0;
     border-radius: 5px;
 }
+
+.exercice {
+    background-color: #f5f3ff;
+    border: 1px solid #8b5cf6;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 30px 0;
+    overflow: hidden;
+}
+
+.exercice h3 {
+    background-color: #7c3aed;
+    color: white;
+    padding: 12px 20px;
+    margin: -20px -20px 20px -20px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border-bottom: none;
+}
+
+.exercice > :last-child {
+    margin-bottom: 0;
+}
