@@ -2,7 +2,7 @@
 
 # La manipulation des données (LMD) : Requêtes d'interrogation avec SELECT
 
-`SELECT` est le mot-clé le plus important et le plus utilisé en SQL : il permet de sélectionner des lignes, des colonnes d'une ou plusieurs tables, mais aussi transformer des données par l'utilisation de fonction ou encore réaliser des calculs.
+`SELECT` est le mot-clé le plus important et le plus utilisé en SQL : il permet de sélectionner des lignes, des colonnes d'une ou plusieurs tables, mais aussi de transformer des données par l'utilisation de fonction ou encore réaliser des calculs.
 
 ![](https://cgouygou.github.io/TNSI/T04_BasesDonnees/images/meme_select.jpeg)
 
@@ -11,7 +11,7 @@
 
 **Exemple-type**
 
-Tous les exemples de ce chapitre sont à tester à partir de la base de données [livres.db](https://cgouygou.github.io/TNSI/T04_BasesDonnees/data/livres.db) issue de l'ouvrage paru chez Ellipses, cité en bibliographie dans les sources du site, qui reprend (à peu-près) le schéma de la base *bibliothèque* étudiée aux chapitres précédents.
+Tous les exemples de ce chapitre sont à tester à partir de la base de données [livres.db](https://github.com/Olivier-Baillet/Terminale_NSI/blob/main/Travaux_pratiques/BDD/livres.db) issue de l'ouvrage paru chez Ellipses.
 
 </aside>
 
